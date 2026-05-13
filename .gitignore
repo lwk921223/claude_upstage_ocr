@@ -1,0 +1,11 @@
+.mcp.json
+.env
+.env.*
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.claude/settings.local.json
+node_modules/
+dist/
+.DS_Store
